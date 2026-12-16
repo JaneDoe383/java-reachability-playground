@@ -20,7 +20,7 @@ jobs:
 
       - name: Build and analyze
         run: |
-          mvn verify sonar:sonar \
+          mvn verify org.sonarsource.scanner.maven:sonar-maven-plugin:sonar \
             -Dsonar.projectKey=JaneDoe383_java-reachability-playground \
             -Dsonar.organization=sonaranalysis-codered \
             -Dsonar.host.url=https://sonarcloud.io
